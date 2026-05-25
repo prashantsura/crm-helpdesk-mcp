@@ -1,0 +1,27 @@
+# Dependency directories
+node_modules/
+jspm_packages/
+.pnp
+.pnp.js
+
+# Environment configuration (Sensitive API Tokens)
+.env
+.env.development.local
+.env.test.local
+.env.production.local
+.env.local
+
+# Python environment and cache
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# Operational Data & Temporary Ticket Dumps (Sensitive Customer Info)
+*.json
+*.csv
+*.xlsx
+*.txt
+!package.json
+!package-lock.json

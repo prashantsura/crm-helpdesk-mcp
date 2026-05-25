@@ -1,0 +1,15 @@
+{
+  "name": "hubspot-helpdesk-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for managing HubSpot Helpdesk support tickets",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@hubspot/api-client": "^12.0.1",
+    "@modelcontextprotocol/sdk": "^1.12.1",
+    "dotenv": "^16.4.7"
+  }
+}
